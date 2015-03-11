@@ -1,5 +1,5 @@
-To research
-https://github.com/sindresorhus/pageres (has companion Grunt task)
+# To research
+* https://github.com/sindresorhus/pageres (has companion Grunt task)
 * https://github.com/sindresorhus/strip-debug
 * https://github.com/sindresorhus/jshint-stylish (used in conjunction with Grunt task)
 * https://github.com/jshint/fixmyjs
@@ -11,6 +11,6 @@ https://github.com/sindresorhus/pageres (has companion Grunt task)
 * * https://developers.google.com/speed/pagespeed/module/filter-prioritize-critical-css (critical css prioritization)
 • https://github.com/addyosmani/critical (has companion Grunt task)
 
-Accepted
+# Accepted
 
-Rejected
+# Rejected

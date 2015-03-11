@@ -1,9 +1,9 @@
 [Becoming a](http://wesbos.github.io/Sublime-Text-Power-User-Talk/#1)
 
 # To Research
-[Autocomplete filenames](https://github.com/BoundInCode/AutoFileName)
-[Sublime JSHint](https://github.com/victorporof/Sublime-JSHint)
-[View Gitdiff in the gutter](https://github.com/jisaacks/GitGutter)
+* [Autocomplete filenames](https://github.com/BoundInCode/AutoFileName)
+* [Sublime JSHint](https://github.com/victorporof/Sublime-JSHint)
+* [View Gitdiff in the gutter](https://github.com/jisaacks/GitGutter)
 
 # Accepted
 * AdvancedNewFile (can be really slow)

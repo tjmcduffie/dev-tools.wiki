@@ -1,4 +1,4 @@
-# To research
+# Research
 * https://github.com/sindresorhus/pageres (has companion Grunt task)
 * https://github.com/sindresorhus/strip-debug
 * https://github.com/sindresorhus/jshint-stylish (used in conjunction with Grunt task)

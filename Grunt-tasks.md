@@ -1,4 +1,4 @@
-# Tasks to research
+# Research
 * https://github.com/sindresorhus/grunt-pageres
 * https://github.com/sindresorhus/grunt-eslint
 * https://github.com/sindresorhus/time-grunt
@@ -9,6 +9,6 @@
 * https://github.com/bezoerb/grunt-critical
 
 
-# Tasks accepted
+# Accepted
 
-# Tasks rejected
+# Rejected

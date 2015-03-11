@@ -6,6 +6,8 @@
 * https://github.com/gruntjs/grunt-contrib-htmlmin
 * https://github.com/sindresorhus/grunt-concurrent
 * https://github.com/addyosmani/grunt-uncss
+* https://github.com/bezoerb/grunt-critical
+
 
 # Tasks accepted
 

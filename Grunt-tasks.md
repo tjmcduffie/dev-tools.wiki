@@ -7,6 +7,7 @@
 * https://github.com/sindresorhus/grunt-concurrent
 * https://github.com/addyosmani/grunt-uncss
 * https://github.com/bezoerb/grunt-critical
+* https://github.com/fatso83/grunt-penthouse
 
 
 # Accepted

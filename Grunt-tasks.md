@@ -8,6 +8,7 @@
 * https://github.com/addyosmani/grunt-uncss
 * https://github.com/bezoerb/grunt-critical
 * https://github.com/fatso83/grunt-penthouse
+* https://github.com/tkadlec/grunt-perfbudget
 
 
 # Accepted

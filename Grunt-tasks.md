@@ -9,7 +9,7 @@
 * https://github.com/bezoerb/grunt-critical
 * https://github.com/fatso83/grunt-penthouse
 * https://github.com/tkadlec/grunt-perfbudget
-
+* https://github.com/jrcryer/grunt-pagespeed
 
 # Accepted
 

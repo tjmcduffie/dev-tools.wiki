@@ -1,6 +1,6 @@
 # Research
 * https://github.com/btford/grunt-conventional-changelog
-** follows conventions for commit messages: https://github.com/btford/grunt-conventional-changelog
+* * follows conventions for commit messages: https://github.com/btford/grunt-conventional-changelog
 * https://github.com/sindresorhus/grunt-pageres
 * https://github.com/sindresorhus/grunt-eslint
 * https://github.com/sindresorhus/time-grunt
